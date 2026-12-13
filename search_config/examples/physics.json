@@ -1,0 +1,531 @@
+{
+  "profile": {
+    "name": "Particle physics, software and AI",
+    "scoring": {
+      "note": "Topic scores only order records for review. They are not fit or eligibility findings and do not set ranks.",
+      "title_multiplier": 2,
+      "min_body_hits": 2,
+      "focus_groups": ["AI", "Physics and astronomy", "Software, data, and open science"],
+      "score_until": ["Program contacts", "Awards made through this program", "Related programs"],
+      "ignore_phrases": [
+        "mathematical and physical sciences",
+        "early-concept grants for exploratory research",
+        "better fits to the small business innovation research",
+        "small business technology transfer (sttr) programs"
+      ]
+    },
+    "term_groups": [
+      {
+        "name": "AI",
+        "weight": 5,
+        "terms": [
+          "artificial intelligence",
+          "AI",
+          "machine learning",
+          "deep learning",
+          "neural network",
+          "neural networks",
+          "foundation model",
+          "foundation models",
+          "large language model",
+          "super intelligence",
+          "autonomous science",
+          "AI-enabled",
+          "AI-driven"
+        ]
+      },
+      {
+        "name": "Physics and astronomy",
+        "weight": 5,
+        "terms": [
+          "physics",
+          "astrophysics",
+          "astronomy",
+          "astronomical",
+          "cosmology",
+          "high energy",
+          "nuclear physics",
+          "particle physics",
+          "elementary particle",
+          "gravitational",
+          "cosmic",
+          "neutrino",
+          "dark matter",
+          "fermi",
+          "gamma-ray",
+          "swift",
+          "plasma",
+          "condensed matter",
+          "cosmic ray",
+          "cosmic rays",
+          "astroparticle",
+          "particle astrophysics",
+          "heavy ion",
+          "heavy-ion",
+          "hadron",
+          "hadrons"
+        ]
+      },
+      {
+        "name": "Team methods",
+        "weight": 3,
+        "terms": [
+          "simulation",
+          "simulations",
+          "high-performance computing",
+          "high performance computing",
+          "HPC",
+          "GPU",
+          "GPUs",
+          "quantum computing",
+          "quantum computer",
+          "quantum computers",
+          "quantum algorithms",
+          "quantum information"
+        ]
+      },
+      {
+        "name": "Software, data, and open science",
+        "weight": 5,
+        "terms": [
+          "software",
+          "research software",
+          "scientific software",
+          "open source",
+          "open-source",
+          "open science",
+          "open data",
+          "dataset",
+          "datasets",
+          "data analysis",
+          "data science",
+          "big data",
+          "data-intensive",
+          "data-enabled",
+          "data-driven",
+          "data analytics",
+          "data management",
+          "cyberinfrastructure",
+          "scientific computing",
+          "computational science",
+          "reproducibility",
+          "reproducible",
+          "uncertainty quantification",
+          "statistical",
+          "statistics"
+        ],
+        "title_terms": ["data", "computational", "computing", "algorithms"]
+      },
+      {
+        "name": "Short first stage",
+        "weight": 2,
+        "terms": [
+          "white paper",
+          "concept outline",
+          "concept paper",
+          "preliminary proposal",
+          "pre-application",
+          "project pitch",
+          "broad agency",
+          "office-wide",
+          "SBIR",
+          "STTR"
+        ]
+      },
+      {
+        "name": "Earth science and Hawaii",
+        "weight": 2,
+        "terms": ["earth science", "earth system", "remote sensing", "ocean", "climate", "hawaii", "hawaiʻi"]
+      }
+    ],
+    "penalties": [
+      {
+        "name": "Hardware build",
+        "weight": -8,
+        "note": "A title term applies the penalty unless the title also has an AI or software/data term. Body terms apply it only when they outnumber the focus terms.",
+        "title_exempt_groups": ["AI", "Software, data, and open science"],
+        "title_terms": [
+          "instrumentation",
+          "instrument",
+          "instruments",
+          "device",
+          "devices",
+          "manufacturing",
+          "fabrication",
+          "test bed",
+          "testbed",
+          "hardware",
+          "infrastructure",
+          "circuits",
+          "semiconductor",
+          "semiconductors",
+          "microelectronics",
+          "robotics",
+          "prototype",
+          "prototypes",
+          "equipment"
+        ],
+        "body_terms": [
+          "prototype",
+          "prototypes",
+          "prototyping",
+          "fabrication",
+          "fabricate",
+          "hardware",
+          "instrumentation",
+          "instrument development",
+          "device",
+          "devices",
+          "manufacturing",
+          "testbed",
+          "test bed",
+          "semiconductor",
+          "microelectronics",
+          "equipment",
+          "apparatus",
+          "robotics",
+          "robot",
+          "robots",
+          "sensor",
+          "sensors",
+          "construction"
+        ],
+        "min_body_hits": 3
+      },
+      {
+        "name": "Training, education, or fellowship",
+        "weight": -6,
+        "note": "These programs fund students, teachers, or individual fellows, not an independent research team.",
+        "title_terms": [
+          "research experiences for undergraduates",
+          "REU",
+          "fellowship",
+          "fellowships",
+          "postdoctoral",
+          "graduate",
+          "undergraduate",
+          "education",
+          "educational",
+          "k-12",
+          "workforce",
+          "training",
+          "career",
+          "students",
+          "learners",
+          "teacher",
+          "teachers"
+        ]
+      }
+    ],
+    "agency_prefixes": ["NSF", "NASA", "PAMS", "DOE", "DOD", "DOC", "DOI-USGS", "EPA"]
+  },
+  "queries": [
+    {
+      "agencies": "NSF"
+    },
+    {
+      "agencies": "NASA|NASA-HQ"
+    },
+    {
+      "agencies": "PAMS-SC"
+    },
+    {
+      "agencies": "DOD-DARPA-DSO|DOD-DARPA-IPTO|DOD-DARPA-TTO|DOD-DARPA-MTO|DOD-DARPA-BTO|DOD-DARPA-STO"
+    },
+    {
+      "agencies": "DOD-AFOSR"
+    },
+    {
+      "agencies": "DOD-ONR"
+    },
+    {
+      "agencies": "DOC-DOCNOAAERA"
+    },
+    {
+      "agencies": "DOE|DOE-ARPAE|DOE-GFO|DOE-ID|DOE-NETL"
+    },
+    {
+      "agencies": "DOC-NIST"
+    },
+    {
+      "keyword": "\"scientific machine learning\""
+    },
+    {
+      "keyword": "\"physics\" \"artificial intelligence\""
+    },
+    {
+      "keyword": "\"scientific data\""
+    },
+    {
+      "keyword": "\"Hawaii\""
+    },
+    {
+      "keyword": "\"broad agency\" \"data\""
+    }
+  ],
+  "grants": {
+    "statuses": "posted|forecasted",
+    "rows": 100,
+    "max_pages": 30,
+    "max_details": 60
+  },
+  "report": {
+    "lead_score": 10,
+    "visible_leads": 20,
+    "deadline_days": 45,
+    "review_days": 35,
+    "min_score": 1
+  },
+  "watch_sources": true,
+  "sources": [
+    {
+      "id": "nsf_pappg",
+      "url": "https://www.nsf.gov/policies/pappg",
+      "expected_text": "Proposal"
+    },
+    {
+      "id": "nsf_special_proposals",
+      "url": "https://www.nsf.gov/policies/pappg/24-1/ch-2-proposal-preparation",
+      "expected_text": "EAGER"
+    },
+    {
+      "id": "nsf_eligibility",
+      "url": "https://www.nsf.gov/policies/pappg/24-1/ch-1-pre-submission",
+      "expected_text": "For-profit"
+    },
+    {
+      "id": "nsf_pesose",
+      "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
+      "expected_text": "Track 1"
+    },
+    {
+      "id": "nsf_sbirsttr",
+      "url": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510/solicitation",
+      "expected_text": "26-510"
+    },
+    {
+      "id": "nsf_pitch",
+      "url": "https://seedfund.nsf.gov/apply/project-pitch-information/",
+      "expected_text": "3500"
+    },
+    {
+      "id": "nsf_ai_datasets",
+      "url": "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery",
+      "expected_text": "AI Datasets"
+    },
+    {
+      "id": "doe_open",
+      "url": "https://science.osti.gov/grants/FOAs/Open",
+      "expected_text": "3665"
+    },
+    {
+      "id": "doe_open_notice",
+      "url": "https://science.osti.gov/-/media/grants/pdf/foas/2027/DE-FOA-0003665-Part-1.pdf",
+      "expected_text": "3665"
+    },
+    {
+      "id": "doe_genesis",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/350588",
+      "expected_text": "3612"
+    },
+    {
+      "id": "darpa_baa",
+      "url": "https://www.darpa.mil/research/opportunities/baa",
+      "expected_text": "office"
+    },
+    {
+      "id": "darpa_opportunities",
+      "url": "https://www.darpa.mil/research/opportunities",
+      "expected_text": "opportunit"
+    },
+    {
+      "id": "darpa_dso_notice",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354844",
+      "expected_text": "HR001126S0015"
+    },
+    {
+      "id": "darpa_ipto_notice",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354991",
+      "expected_text": "HR001126S0011"
+    },
+    {
+      "id": "onr_notice",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355109",
+      "expected_text": "N0001425SB001"
+    },
+    {
+      "id": "afosr_notice",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/352688",
+      "expected_text": "FA955026S0001"
+    },
+    {
+      "id": "noaa_ai_notice",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355380",
+      "expected_text": "33392"
+    },
+    {
+      "id": "nasa_roses_blog",
+      "url": "https://science.nasa.gov/researchers/solicitations/roses-2025/",
+      "expected_text": "ROSES",
+      "windows_fallback": true
+    },
+    {
+      "id": "nasa_roses_table",
+      "url": "https://solicitation.nasaprs.com/ROSES2025table2",
+      "expected_text": "ROSES",
+      "windows_fallback": true
+    },
+    {
+      "id": "nasa_agigo",
+      "url": "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1046252&solicitationId=%7BA952E51B-7AD4-B180-2F8C-4E8A79AFFAED%7D&viewSolicitationDocument=1",
+      "expected_text": "CYCLE 20",
+      "windows_fallback": true
+    },
+    {
+      "id": "nasa_roses_rules",
+      "url": "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1053488&solicitationId=%7BA952E51B-7AD4-B180-2F8C-4E8A79AFFAED%7D&viewSolicitationDocument=1",
+      "expected_text": "ELIGIBILITY",
+      "windows_fallback": true
+    },
+    {
+      "id": "nasa_rrnes",
+      "url": "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1083027&solicitationId=%7BF2C85D95-15CF-AB33-C8A7-2BF14ADA5A8A%7D&viewSolicitationDocument=1",
+      "expected_text": "Rapid Response",
+      "windows_fallback": true
+    },
+    {
+      "id": "htdc_grants",
+      "url": "https://www.htdc.org/funding/hsbir-grants/",
+      "expected_text": "Phase 0"
+    },
+    {
+      "id": "htdc_program",
+      "url": "https://www.htdc.org/programs/hawaii-small-business-innovation-research-program/",
+      "expected_text": "3,000"
+    },
+    {
+      "id": "sbir_topics",
+      "url": "https://www.sbir.gov/topics",
+      "expected_text": "Funding"
+    },
+    {
+      "id": "diu_open",
+      "url": "https://www.diu.mil/work-with-us/open-solicitations",
+      "expected_text": "Pathways"
+    },
+    {
+      "id": "doe_exchange",
+      "url": "https://exchange.energy.gov/",
+      "expected_text": "Funding",
+      "windows_fallback": true
+    },
+    {
+      "id": "hawaii_procurement",
+      "url": "https://hiepro.ehawaii.gov/welcome.html",
+      "expected_text": "HIePRO"
+    },
+    {
+      "id": "nsf_mps_physics",
+      "url": "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf26-523/solicitation",
+      "expected_text": "Physics at the Information Frontier"
+    },
+    {
+      "id": "nsf_sbir_instruments",
+      "url": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology-0/nsf26-511/solicitation",
+      "expected_text": "26-511"
+    },
+    {
+      "id": "nsf_sbir_description",
+      "url": "https://seedfund.nsf.gov/solicitation-project-description/",
+      "expected_text": "Phase I"
+    },
+    {
+      "id": "nsf_pesose_agents",
+      "url": "https://www.nsf.gov/funding/opportunities/dcl-advancing-artificial-intelligence-ai-agent-ecosystems",
+      "expected_text": "protocol"
+    },
+    {
+      "id": "onr_current",
+      "url": "https://www.onr.navy.mil/work-with-us/funding-opportunities/announcements",
+      "expected_text": "N0001425SB001"
+    },
+    {
+      "id": "darpa_dso_summary",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354845",
+      "format": "docx",
+      "expected_text": "pages"
+    },
+    {
+      "id": "darpa_dso_abstract",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354847",
+      "format": "docx",
+      "expected_text": "pages"
+    },
+    {
+      "id": "darpa_dso_proposal",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354849",
+      "format": "docx",
+      "expected_text": "pages"
+    },
+    {
+      "id": "darpa_ipto_abstract",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354950",
+      "format": "docx",
+      "expected_text": "pages"
+    },
+    {
+      "id": "nsf_rdm_dcl",
+      "url": "https://www.nsf.gov/funding/opportunities/dcl-leveraging-cyberinfrastructure-research-data-management-rdm",
+      "expected_text": "There is not a deadline for concept outlines"
+    },
+    {
+      "id": "nsf_ai_datasets_notice",
+      "url": "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery/nsf26-512/solicitation",
+      "expected_text": "26-512"
+    },
+    {
+      "id": "sbir_eligibility_guide",
+      "url": "https://www.sbir.gov/sites/default/files/elig_size_compliance_guide.pdf",
+      "expected_text": "OWNERSHIP"
+    },
+    {
+      "id": "htdc_rules",
+      "url": "https://www.htdc.org/wp-content/uploads/Chapter15-32_Hawaii-Small-Business-Innovation-Research-and-Small-Business-Technology-Transfer-Grant-Program-2018.pdf",
+      "expected_text": "Eligibility requirements"
+    },
+    {
+      "id": "htdc_phase0_form",
+      "url": "https://www.tfaforms.com/4709459",
+      "label": "Hawaiʻi SBIR and STTR Phase 0",
+      "highlight": "Applications are currently closed",
+      "expected_text": "Matching Grant Program Application - Phase 0"
+    },
+    {
+      "id": "doe_faster",
+      "url": "https://apply07.grants.gov/grantsws/rest/opportunity/att/download/355772",
+      "min_chars": 500
+    },
+    {
+      "id": "nasa_ariel",
+      "url": "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1184652&solicitationId=%7B40B3D2E0-A6B1-37C7-AE10-C2614F53B575%7D&viewSolicitationDocument=1",
+      "min_chars": 500,
+      "windows_fallback": true
+    },
+    {
+      "id": "nasa_astro_overview",
+      "url": "https://nspires.nasaprs.com/external/viewrepositorydocument?cmdocumentid=1036501&solicitationId=%7B14FFD7A0-5539-4C5C-ACC5-530F9A4ADB0E%7D&viewSolicitationDocument=1",
+      "min_chars": 500,
+      "windows_fallback": true
+    },
+    {
+      "id": "diu_gambit",
+      "url": "https://www.diu.mil/work-with-us/submit-solution/PROJ00667",
+      "min_chars": 500
+    },
+    {
+      "id": "diu_cso",
+      "url": "https://s3.us-gov-west-1.amazonaws.com/publicdocs.diu.mil/DIU_CSO_Amend_0001_HQ0845-20-S-C001.pdf",
+      "min_chars": 500
+    }
+  ]
+}

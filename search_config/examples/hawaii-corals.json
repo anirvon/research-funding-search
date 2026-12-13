@@ -1,0 +1,110 @@
+{
+  "profile": {
+    "name": "Coral research in Hawaiʻi",
+    "term_groups": [
+      {
+        "name": "Coral biology and reef restoration",
+        "weight": 8,
+        "keywords": ["coral reef", "coral restoration"],
+        "terms": [
+          "coral reefs", "coral-reef", "corals", "reef-building corals", "stony coral",
+          "coral bleaching", "coral disease", "coral health", "coral resilience", "coral reproduction",
+          "coral recruitment", "coral cover", "coral conservation", "coral ecology", "reef restoration"
+        ],
+        "title_terms": ["coral research", "coral biology", "coral monitoring"]
+      },
+      {
+        "name": "Hawaii",
+        "weight": 3,
+        "keywords": ["Hawaii"],
+        "terms": [
+          "Hawaiian", "Hawaiʻi", "Hawai'i", "Hawai‘i", "Hawai’i", "Hawaiian Islands",
+          "Oahu", "Oʻahu", "O'ahu", "Maui", "Kauai", "Kauaʻi", "Kaua'i",
+          "Molokai", "Molokaʻi", "Lanai", "Lānaʻi", "Kāneʻohe Bay", "Kaneohe Bay",
+          "Papahānaumokuākea", "Papahanaumokuakea"
+        ]
+      },
+      {
+        "name": "Marine research programs",
+        "weight": 5,
+        "terms": ["marine ecology"],
+        "title_terms": ["Ocean Sciences Program"]
+      },
+      {
+        "name": "Reef ecology and environmental stress",
+        "weight": 1,
+        "keywords": ["reef resilience"],
+        "terms": [
+          "marine heatwave", "marine heatwaves", "ocean acidification", "thermal tolerance",
+          "reef ecology", "marine biodiversity", "reef fish", "benthic monitoring", "nearshore water quality"
+        ]
+      }
+    ],
+    "scoring": {
+      "title_multiplier": 2,
+      "min_body_hits": 1,
+      "focus_groups": ["Coral biology and reef restoration"],
+      "score_until": ["Program contacts", "Awards made through this program", "Related programs"],
+      "ignore_phrases": ["early-concept grants for exploratory research"]
+    },
+    "penalties": [
+      {
+        "name": "Travel awards",
+        "weight": -4,
+        "title_terms": ["travel award", "travel awards", "conference travel"],
+        "title_exempt_groups": ["Coral biology and reef restoration"],
+        "body_terms": ["travel stipend", "travel stipends"],
+        "min_body_hits": 3
+      }
+    ],
+    "agency_prefixes": []
+  },
+  "queries": [
+    {
+      "agencies": "NSF"
+    },
+    {
+      "agencies": "DOC-DOCNOAAERA"
+    },
+    {
+      "keyword": "coral"
+    }
+  ],
+  "grants": {
+    "statuses": "posted|forecasted",
+    "rows": 100,
+    "max_pages": 30,
+    "max_details": 60
+  },
+  "report": {
+    "lead_score": 10,
+    "visible_leads": 20,
+    "deadline_days": 45,
+    "review_days": 35,
+    "min_score": 8
+  },
+  "watch_sources": true,
+  "sources": [
+    {
+      "id": "hawaii_sea_grant",
+      "label": "Hawaiʻi Sea Grant",
+      "highlight": "Island Resilience (pre-proposals",
+      "url": "https://seagrant.soest.hawaii.edu/research/request-for-proposals/",
+      "expected_text": "Sea Grant"
+    },
+    {
+      "id": "noaa_coral_funding",
+      "label": "NOAA Coral Reef Conservation Program",
+      "highlight": "Search Assistance Listing",
+      "url": "https://coralreef.noaa.gov/funding/opportunities",
+      "expected_text": "Coral Reef"
+    },
+    {
+      "id": "nfwf_coral_stewardship",
+      "label": "Coral Reef Stewardship Fund",
+      "highlight": "Promote active coral restoration",
+      "url": "https://www.nfwf.org/programs/coral-reef-stewardship-fund",
+      "expected_text": "Coral Reef Stewardship Fund"
+    }
+  ]
+}

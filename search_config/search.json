@@ -1,0 +1,74 @@
+{
+  "profile": {
+    "name": "Water, energy and learning sciences",
+    "term_groups": [
+      {
+        "name": "Water resources",
+        "weight": 5,
+        "keywords": ["water quality"],
+        "terms": ["hydrology", "water resources", "watershed"],
+        "title_terms": ["groundwater"]
+      },
+      {
+        "name": "Renewable energy",
+        "weight": 5,
+        "keywords": ["renewable energy"],
+        "terms": ["solar power", "wind energy", "energy storage"]
+      },
+      {
+        "name": "Learning sciences",
+        "weight": 4,
+        "keywords": ["learning sciences"],
+        "terms": ["science education", "learning environments", "classroom research"]
+      }
+    ],
+    "scoring": {
+      "title_multiplier": 2,
+      "min_body_hits": 2,
+      "focus_groups": [],
+      "score_until": ["Program contacts", "Awards made through this program", "Related programs"],
+      "ignore_phrases": ["early-concept grants for exploratory research"]
+    },
+    "penalties": [
+      {
+        "name": "Travel awards",
+        "weight": -4,
+        "title_terms": ["travel award", "travel awards"],
+        "title_exempt_groups": [],
+        "body_terms": ["travel stipend", "travel stipends"],
+        "min_body_hits": 3
+      }
+    ],
+    "agency_prefixes": []
+  },
+  "queries": [
+    {
+      "agencies": "NSF"
+    },
+    {
+      "agencies": "PAMS-SC"
+    }
+  ],
+  "grants": {
+    "statuses": "posted|forecasted",
+    "rows": 100,
+    "max_pages": 30,
+    "max_details": 60
+  },
+  "report": {
+    "lead_score": 10,
+    "visible_leads": 20,
+    "deadline_days": 45,
+    "review_days": 35,
+    "min_score": 1
+  },
+  "watch_sources": true,
+  "sources": [
+    {
+      "id": "nsf_pappg",
+      "label": "NSF proposal guide",
+      "url": "https://www.nsf.gov/policies/pappg",
+      "expected_text": "Proposal"
+    }
+  ]
+}

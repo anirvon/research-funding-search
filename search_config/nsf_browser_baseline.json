@@ -1,0 +1,1511 @@
+{
+  "observed_on": "2026-11-06",
+  "source": "NSF Funding Search; current opportunities; no filters; DCLs included",
+  "browser_count": 376,
+  "rows": [
+    {
+      "Title": "Supplemental Funding Requests to Support Super Intelligence (SI) Innovation in the Presidential SI Challenge",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-support-super-intelligence-si"
+    },
+    {
+      "Title": "Astronomical Sciences Innovations (Astro-Innovations)",
+      "URL": "https://www.nsf.gov/funding/opportunities/astro-innovations-astronomical-sciences-innovations/pd26-1257"
+    },
+    {
+      "Title": "Astronomical Sciences Core Research (Astro-Core)",
+      "URL": "https://www.nsf.gov/funding/opportunities/astro-core-astronomical-sciences-core-research/pd26-1678"
+    },
+    {
+      "Title": "Astronomical Sciences Technology and Instrumentation (ATI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ati-astronomical-sciences-technology-instrumentation/pd26-1218"
+    },
+    {
+      "Title": "NSF Graduate Research Fellowship Program (GRFP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program/nsf26-526"
+    },
+    {
+      "Title": "Condensed Matter and Materials Theory (CMMT)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cmmt-condensed-matter-materials-theory/pd26-1765"
+    },
+    {
+      "Title": "Mathematical Sciences Focused Research Groups (MS-FRG)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ms-frg-mathematical-sciences-focused-research-groups/pd26-7970"
+    },
+    {
+      "Title": "Mathematical Sciences Research Training Groups (MS-RTG)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ms-rtg-mathematical-sciences-research-training-groups/pd26-7334"
+    },
+    {
+      "Title": "Bioinnovation and Infrastructure (BI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/bi-bioinnovation-infrastructure/158962"
+    },
+    {
+      "Title": "Foundations of Life (FL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fl-foundations-life/158960"
+    },
+    {
+      "Title": "Living Systems (LS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ls-living-systems/158961"
+    },
+    {
+      "Title": "Expeditions in Computing (Expeditions)",
+      "URL": "https://www.nsf.gov/funding/opportunities/expeditions-expeditions-computing/nsf26-525"
+    },
+    {
+      "Title": "EMERGING FRONTIERS IN RESEARCH AND INNOVATION (EFRI): Wave-Based Computing (WBC) ( EFRI-WBC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/efri-wbc-emerging-frontiers-research-innovation-efri-wave-based/nsf26-524"
+    },
+    {
+      "Title": "MPS Physics Research Programs (MPS Physics)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mps-physics-mps-physics-research-programs/nsf26-523"
+    },
+    {
+      "Title": "MPS Astronomical Sciences Research Programs (MPS Astro)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mps-astro-mps-astronomical-sciences-research-programs/nsf26-522"
+    },
+    {
+      "Title": "MPS Materials Research Programs (MPS Materials)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mps-materials-mps-materials-research-programs/nsf26-521"
+    },
+    {
+      "Title": "MPS Mathematical Sciences Research Programs (MPS MathSci)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mps-mathsci-mps-mathematical-sciences-research-programs/nsf26-520"
+    },
+    {
+      "Title": "MPS Chemistry Research Programs (MPS Chem)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mps-chem-mps-chemistry-research-programs/nsf26-519"
+    },
+    {
+      "Title": "Engineering (ENG): Chemical, Bioengineering, Energy, and Transport Systems (CBET)",
+      "URL": "https://www.nsf.gov/funding/opportunities/engineering-eng-chemical-bioengineering-energy-transport/nsf26-518"
+    },
+    {
+      "Title": "Core Research in Biological Sciences (BIO Core)",
+      "URL": "https://www.nsf.gov/funding/opportunities/bio-core-core-research-biological-sciences/nsf26-517"
+    },
+    {
+      "Title": "Geosciences Core Research: Atmospheric, Geospace, Earth and Ocean Sciences (GEO Core)",
+      "URL": "https://www.nsf.gov/funding/opportunities/geo-core-geosciences-core-research-atmospheric-geospace-earth-ocean/nsf26-516"
+    },
+    {
+      "Title": "Engineering (ENG): Civil, Mechanical, and Manufacturing Innovation (CMMI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/engineering-eng-civil-mechanical-manufacturing-innovation/nsf26-515"
+    },
+    {
+      "Title": "Engineering : Electrical, Communications, and Computing Systems (ECCS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/eccs-engineering-electrical-communications-computing-systems/nsf26-514"
+    },
+    {
+      "Title": "Ocean Sciences Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/ocean-sciences-program/158860"
+    },
+    {
+      "Title": "Atmospheric and Geospace Sciences Program (AGS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ags-atmospheric-geospace-sciences-program/158858"
+    },
+    {
+      "Title": "Earth Sciences Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/earth-sciences-program/158859"
+    },
+    {
+      "Title": "U.S. National Science Foundation State and Regional Artificial Intelligence Infrastructure Hubs:",
+      "URL": "https://www.nsf.gov/funding/opportunities/us-national-science-foundation-state-regional-artificial/nsf26-513"
+    },
+    {
+      "Title": "Unleashing a new age of AI-enabled scientific discovery through the Genesis Mission",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-unleashing-new-age-ai-enabled-scientific-discovery-through"
+    },
+    {
+      "Title": "Unlocking Dataset Value for AI-Enabled Scientific Discovery (AI Datasets)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ai-datasets-unlocking-dataset-value-ai-enabled-scientific-discovery/nsf26-512"
+    },
+    {
+      "Title": "Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs : A Pilot Emphasis on Scientific Instrumentation.",
+      "URL": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology-0/nsf26-511"
+    },
+    {
+      "Title": "Small Business Innovation Research / Small Business Technology Transfer Phase I, Phase II, Fast-Track Programs SBIR/STTR: Developing Deep Technologies that Advance U.S. Competitiveness and Security",
+      "URL": "https://www.nsf.gov/funding/opportunities/small-business-innovation-research-small-business-technology/nsf26-510"
+    },
+    {
+      "Title": "Gravitational Physics (GP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/gp-gravitational-physics/pd26-1243"
+    },
+    {
+      "Title": "Transport Phenomena",
+      "URL": "https://www.nsf.gov/funding/opportunities/transport-phenomena/pd26-366y"
+    },
+    {
+      "Title": "Engineering Biological and Biomedical Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/engineering-biological-biomedical-systems/pd26-369y"
+    },
+    {
+      "Title": "Chemical Process Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/chemical-process-systems/pd26-367y"
+    },
+    {
+      "Title": "Energy, Water, and Resource Engineering",
+      "URL": "https://www.nsf.gov/funding/opportunities/energy-water-resource-engineering/pd26-370y"
+    },
+    {
+      "Title": "Organizational Change in the Professional Formation of Engineers (ENGINEER:OC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/engineeroc-organizational-change-professional-formation-engineers/pd26-1342"
+    },
+    {
+      "Title": "Professional Formation of Engineers (PFE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pfe-professional-formation-engineers/pd26-1341"
+    },
+    {
+      "Title": "Intelligent and Interactive Dynamic Systems (IIDS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/iids-intelligent-interactive-dynamic-systems/pd26-360y"
+    },
+    {
+      "Title": "Engineering for the Built Environment (EBE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ebe-engineering-built-environment/pd26-359y"
+    },
+    {
+      "Title": "Electronic, Photonic, Magnetic, and Quantum Devices (EPMQD)",
+      "URL": "https://www.nsf.gov/funding/opportunities/epmqd-electronic-photonic-magnetic-quantum-devices/pd26-1517"
+    },
+    {
+      "Title": "Energy, Power, Control, and Learning (EPCL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/epcl-energy-power-control-learning/pd26-7607"
+    },
+    {
+      "Title": "Circuits and Systems for Communications and Sensing (CSCS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cscs-circuits-systems-communications-sensing/pd26-7564"
+    },
+    {
+      "Title": "Integrated Data Systems & Services (IDSS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/idss-integrated-data-systems-services/nsf26-509"
+    },
+    {
+      "Title": "Advanced Manufacturing, Design, and Operations (AMDO)",
+      "URL": "https://www.nsf.gov/funding/opportunities/amdo-advanced-manufacturing-design-operations/pd26-361y"
+    },
+    {
+      "Title": "TechAccess: AI-Ready America",
+      "URL": "https://www.nsf.gov/funding/opportunities/techaccess-ai-ready-america/nsf26-508"
+    },
+    {
+      "Title": "Empowering and Educating Children to Thrive in a Digital Era",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-empowering-educating-children-thrive-digital-era"
+    },
+    {
+      "Title": "National Science Foundation Fostering Interdisciplinary Networks to Develop Emergent and Responsive Solutions Foundry (NSF FINDERS FOUNDRY)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-finders-foundry-national-science-foundation-fostering-interdisciplinary/nsf26-507"
+    },
+    {
+      "Title": "Mechanics of Advanced Materials Systems (MAMS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mams-mechanics-advanced-materials-systems/pd26-358y"
+    },
+    {
+      "Title": "Advancing Artificial Intelligence (AI) Agent Ecosystems through the National Science Foundation Pathways to Enable Secure Open-Source Ecosystems (NSF PESOSE) Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-artificial-intelligence-ai-agent-ecosystems"
+    },
+    {
+      "Title": "Pathways to Enable Secure Open-Source Ecosystems (PESOSE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506"
+    },
+    {
+      "Title": "National Quantum and Nanotechnology Infrastructure (NQNI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nqni-national-quantum-nanotechnology-infrastructure/nsf26-505"
+    },
+    {
+      "Title": "Postdoctoral Research Fellowships in Biology (PRFB)",
+      "URL": "https://www.nsf.gov/funding/opportunities/prfb-postdoctoral-research-fellowships-biology/nsf26-504"
+    },
+    {
+      "Title": "CyberAICorps Scholarship for Service (CyberAI SFS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cyberai-sfs-cyberaicorps-scholarship-service/nsf26-503"
+    },
+    {
+      "Title": "Tool Development for Molecular and Cell Biology (Tools4Cells)",
+      "URL": "https://www.nsf.gov/funding/opportunities/tools4cells-tool-development-molecular-cell-biology/158828"
+    },
+    {
+      "Title": "Plant Genome Research (PGRP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pgrp-plant-genome-research/pd26-7577"
+    },
+    {
+      "Title": "Leveraging Innovations From Evolution (LIFE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/life-leveraging-innovations-evolution/158827"
+    },
+    {
+      "Title": "National Science Foundation Translation to Practice (NSF TTP) Collaborates with Naval Surface Warfare Center, Dahlgren Division (NSWCDD)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-national-science-foundation-translation-practice-nsf-ttp-0"
+    },
+    {
+      "Title": "Designing Synthetic Cells and Cellular Components (Designer Cells)",
+      "URL": "https://www.nsf.gov/funding/opportunities/designer-cells-designing-synthetic-cells-cellular-components/pd26-8011"
+    },
+    {
+      "Title": "National Science Foundation Translation to Practice (NSF TTP) Collaborates with U.S. Army Combat Capabilities Development Command Ground Vehicle Systems Center (DEVCOM GVSC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-national-science-foundation-translation-practice-nsf-ttp"
+    },
+    {
+      "Title": "NSF Trailblazer Engineering Impact Award (TRAILBLAZER)",
+      "URL": "https://www.nsf.gov/funding/opportunities/trailblazer-nsf-trailblazer-engineering-impact-award/nsf26-502"
+    },
+    {
+      "Title": "Collaboratory to Advance Mathematics Education and Learning for K-12",
+      "URL": "https://www.nsf.gov/funding/opportunities/collaboratory-advance-mathematics-education-learning-k-12/nsf26-501"
+    },
+    {
+      "Title": "Materials Research Science and Engineering Centers (MRSEC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mrsec-materials-research-science-engineering-centers/nsf26-500"
+    },
+    {
+      "Title": "Enabling Discovery Through Genomics (EDGE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/edge-enabling-discovery-through-genomics/pd26-137y"
+    },
+    {
+      "Title": "NSF-NIST Scholars in Residence",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-nist-scholars-residence"
+    },
+    {
+      "Title": "NSF National Innovation Corps Teams (NSF National I-Corps (TM) Teams) program",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-national-innovation-corps-teams-nsf-national-i-corps-tm/nsf25-549"
+    },
+    {
+      "Title": "Accelerating Research Translation (ART)",
+      "URL": "https://www.nsf.gov/funding/opportunities/art-accelerating-research-translation/nsf25-548"
+    },
+    {
+      "Title": "NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding-0"
+    },
+    {
+      "Title": "ExLENT and ATE Supplement Opportunity “Expanding AI Career and Skilled Technical Workforce Opportunities in Support of High School Students”",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-exlent-ate-supplement-opportunity-expanding-ai-career"
+    },
+    {
+      "Title": "NSF STEM K-12 (STEM K-12)",
+      "URL": "https://www.nsf.gov/funding/opportunities/stem-k-12-nsf-stem-k-12/nsf25-545"
+    },
+    {
+      "Title": "Cyber-Physical System Foundations and Connected Communities (CPS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cps-cyber-physical-system-foundations-connected-communities/pd25-7918"
+    },
+    {
+      "Title": "Computing Education Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/computing-education-research/158714"
+    },
+    {
+      "Title": "Computer and Information Science and Engineering : Future Computing Research (Future CoRe)",
+      "URL": "https://www.nsf.gov/funding/opportunities/future-core-computer-information-science-engineering-future-computing/nsf25-543"
+    },
+    {
+      "Title": "Smart Health and Biomedical Research in the Era of Artificial Intelligence and Advanced Data Science (SCH)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sch-smart-health-biomedical-research-era-artificial-intelligence/nsf25-542"
+    },
+    {
+      "Title": "Test Bed: Toward a Network of Programmable Cloud Laboratories (PCL Test Bed)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pcl-test-bed-test-bed-toward-network-programmable-cloud-laboratories/nsf25-541"
+    },
+    {
+      "Title": "National Science Foundation Translation to Practice (NSF TTP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-ttp-national-science-foundation-translation-practice/nsf25-540"
+    },
+    {
+      "Title": "The Research on Research Security Program (RoRS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/rors-research-research-security-program/pd25-275y"
+    },
+    {
+      "Title": "NSF-DFG Lead Agency Opportunity in Chemistry and Chemical Process and Transport Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-dfg-lead-agency-opportunity-chemistry-chemical-process/nsf25-537"
+    },
+    {
+      "Title": "Fire Science Innovations through Research and Education (FIRE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fire-fire-science-innovations-through-research-education/pd25-345y"
+    },
+    {
+      "Title": "Findable Accessible Interoperable Reusable Open Science (FAIROS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fairos-findable-accessible-interoperable-reusable-open-science/nsf25-533"
+    },
+    {
+      "Title": "Cybersecurity Innovation for Cyberinfrastructure (CICI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cici-cybersecurity-innovation-cyberinfrastructure/nsf25-531"
+    },
+    {
+      "Title": "Proposals for the Future of Designing Accountable Software Systems (DASS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-proposals-future-designing-accountable-software-systems-dass"
+    },
+    {
+      "Title": "Collaborations in Artificial Intelligence and Geosciences (CAIG)",
+      "URL": "https://www.nsf.gov/funding/opportunities/caig-collaborations-artificial-intelligence-geosciences/nsf25-530"
+    },
+    {
+      "Title": "Supporting Secondary STEM Educator Preparation at TCUP Institutions",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supporting-secondary-stem-educator-preparation-tcup"
+    },
+    {
+      "Title": "NSF/CASIS Transport Phenomena Research at the International Space Station to Benefit Life on Earth",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsfcasis-transport-phenomena-research-international-space/nsf25-529"
+    },
+    {
+      "Title": "Amplifying STEM Education Investments in and with Rural and Remote Areas and Communities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-amplifying-stem-education-investments-rural-remote-areas"
+    },
+    {
+      "Title": "Antarctic Research Not Requiring U.S. Antarctic Program Field Support",
+      "URL": "https://www.nsf.gov/funding/opportunities/antarctic-research-not-requiring-us-antarctic-program-field/nsf25-526"
+    },
+    {
+      "Title": "Antarctic Research Requiring U.S. Antarctic Program Support for Fieldwork",
+      "URL": "https://www.nsf.gov/funding/opportunities/antarctic-research-requiring-us-antarctic-program-support/nsf25-525"
+    },
+    {
+      "Title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Collaborations for Optimizing Research Ecosystems (E-CORE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/e-core-epscor-research-infrastructure-improvement-program-epscor/nsf25-523"
+    },
+    {
+      "Title": "EPSCoR Research Infrastructure Improvement Program: EPSCoR Research Incubators for STEM Excellence (E-RISE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/e-rise-epscor-research-infrastructure-improvement-program-epscor/nsf25-522"
+    },
+    {
+      "Title": "Special Guidelines for Submitting Collaborative Proposals Under the U.S. NSF/GEO - FAPESP Lead Agency Opportunity on Collaborative Research on Geosciences",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under"
+    },
+    {
+      "Title": "The Division of Earth Sciences Realigns the Disciplinary Research Funding Program Portfolio with Four New Programs",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-division-earth-sciences-realigns-disciplinary-research"
+    },
+    {
+      "Title": "U.S. National Science Foundation Security, Privacy, and Trust in Cyberspace (NSF SaTC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-satc-us-national-science-foundation-security-privacy-trust/nsf25-515"
+    },
+    {
+      "Title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics Program (S-STEM)",
+      "URL": "https://www.nsf.gov/funding/opportunities/s-stem-nsf-scholarships-science-technology-engineering-mathematics/nsf25-514"
+    },
+    {
+      "Title": "Experiential Learning for Emerging and Novel Technologies (ExLENT)",
+      "URL": "https://www.nsf.gov/funding/opportunities/exlent-experiential-learning-emerging-novel-technologies/nsf25-511"
+    },
+    {
+      "Title": "Transformative Approaches to Educating the Semiconductor Workforce (TA-ESW)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-transformative-approaches-educating-semiconductor-workforce"
+    },
+    {
+      "Title": "Designing Materials to Revolutionize and Engineer our Future (DMREF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dmref-designing-materials-revolutionize-engineer-our-future/nsf25-508"
+    },
+    {
+      "Title": "Human-Environment and Geographical Sciences Program (HEGS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hegs-human-environment-geographical-sciences-program/nsf25-507"
+    },
+    {
+      "Title": "Geosciences Open Science Ecosystem (GEO OSE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/geo-ose-geosciences-open-science-ecosystem/nsf25-506"
+    },
+    {
+      "Title": "NSF call for IUCRC (Industry-University Cooperative Research Center) Proposals for a Center Pursuing Optical Tissue-mimicking Phantoms for Biomedical Applications",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-call-iucrc-industry-university-cooperative-research"
+    },
+    {
+      "Title": "Announcing the Opportunity for NSF Researchers to Participate in BioMADE Project Calls as Part of an Integrated Project Team",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-announcing-opportunity-nsf-researchers-participate-biomade"
+    },
+    {
+      "Title": "Cultural Anthropology Program Senior Research Awards (CA-SR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ca-sr-cultural-anthropology-program-senior-research-awards/nsf25-502"
+    },
+    {
+      "Title": "NSF-UKRI/EPSRC Lead Agency Opportunity on Understanding and Exploiting Quantum Information in Chemical Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-ukriepsrc-lead-agency-opportunity-understanding"
+    },
+    {
+      "Title": "Advancing Research at the intersection of Biology and Artificial Intelligence/Machine Learning (AI/ML)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-research-intersection-biology-artificial"
+    },
+    {
+      "Title": "ECosystem for Leading Innovation in Plasma Science and Engineering (ECLIPSE): Special Focus on PFAS and Microelectronics",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-ecosystem-leading-innovation-plasma-science-engineering"
+    },
+    {
+      "Title": "Multilateral Partnerships Leveraging Excellence (MultiPLEx)",
+      "URL": "https://www.nsf.gov/funding/opportunities/multiplex-multilateral-partnerships-leveraging-excellence/pd24-7298"
+    },
+    {
+      "Title": "Research Coordination Network for the National Discovery Cloud for Climate (RCN-NDCC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-coordination-network-national-discovery-cloud"
+    },
+    {
+      "Title": "NSF and the Romanian Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI) Lead Agency Opportunity in the Mathematical and Physical Sciences",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-romanian-executive-agency-higher-education-research"
+    },
+    {
+      "Title": "Advancing Plant Transformation",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-plant-transformation"
+    },
+    {
+      "Title": "U.S. National Science Foundation Research Traineeship Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/us-national-science-foundation-research-traineeship-program/nsf24-597"
+    },
+    {
+      "Title": "Mid-scale Research Infrastructure-1 (Mid-scale RI-1)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mid-scale-ri-1-mid-scale-research-infrastructure-1/nsf24-598"
+    },
+    {
+      "Title": "Computational and Data-Enabled Science and Engineering (CDS&E)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cdse-computational-data-enabled-science-engineering/pd24-8084"
+    },
+    {
+      "Title": "Science Education Alliance-Phage Hunters Advancing Genomics and Evolutionary Science in Two-Year Colleges (SEA-PHAGES-TYCs)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-science-education-alliance-phage-hunters-advancing-genomics"
+    },
+    {
+      "Title": "Supplemental Funding for NSF Established Program to Stimulate Competitive Research (EPSCoR) Recipients for Transitioning NSF EPSCoR Jurisdiction Office Functions to Sustainable Support",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-nsf-established-program-stimulate"
+    },
+    {
+      "Title": "Supplemental Funding Requests to Conduct Experimental Research on the NSF-funded Platforms for Advanced Wireless Research (PAWR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supplemental-funding-requests-conduct-experimental-research"
+    },
+    {
+      "Title": "Engineering Research Initiation (ERI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/eri-engineering-research-initiation/nsf24-590"
+    },
+    {
+      "Title": "NSF EPSCoR Graduate Fellowship Program (EGFP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/egfp-nsf-epscor-graduate-fellowship-program/nsf24-588"
+    },
+    {
+      "Title": "Research on the Science and Technology Enterprise: Indicators, Statistics, and Methods",
+      "URL": "https://www.nsf.gov/funding/opportunities/research-science-technology-enterprise-indicators-statistics/nsf24-587"
+    },
+    {
+      "Title": "NSF National Quantum Virtual Laboratory - Quantum Testbeds (NQVL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nqvl-nsf-national-quantum-virtual-laboratory-quantum-testbeds/nsf24-586"
+    },
+    {
+      "Title": "Advanced Technological Education (ATE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ate-advanced-technological-education/nsf24-584"
+    },
+    {
+      "Title": "Advanced Computing Systems & Services: Adapting to the Rapid Evolution of Science and Engineering Research 2.0",
+      "URL": "https://www.nsf.gov/funding/opportunities/advanced-computing-systems-services-adapting-rapid-evolution/nsf24-583"
+    },
+    {
+      "Title": "Planning Proposals for the NSF Established Program to Stimulate Competitive Research (EPSCoR) Research Incubators for STEM Excellence (E-RISE) and Collaborations for Optimizing Research Ecosystems (E-CORE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-planning-proposals-nsf-established-program-stimulate"
+    },
+    {
+      "Title": "SBIR/STTR Phase IIB Supplemental Funding Requests",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-sbirsttr-phase-iib-supplemental-funding-requests"
+    },
+    {
+      "Title": "NSF Scholarships in Science, Technology, Engineering, and Mathematics Program (S-STEM) Scholarship Supplements for Advanced Technological Education (ATE) Recipients",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-scholarships-science-technology-engineering-mathematics"
+    },
+    {
+      "Title": "Announcement of Topic for the Fiscal Year 2025 and 2026 EPSCoR Research Infrastructure Improvement Program: Focused EPSCoR Collaborations (FEC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-announcement-topic-fiscal-year-2025-2026-epscor-research"
+    },
+    {
+      "Title": "EPSCoR Research Infrastructure Improvement Program: Focused EPSCoR Collaborations Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/epscor-research-infrastructure-improvement-program-focused/nsf24-573"
+    },
+    {
+      "Title": "Correctness for Scientific Computing Systems (CS2)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cs2-correctness-scientific-computing-systems/nsf24-571"
+    },
+    {
+      "Title": "Planning Proposals for Centers of Research Excellence in Science and Technology (CREST Centers) in Computer and Information Science and Engineering (CISE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-planning-proposals-centers-research-excellence-science"
+    },
+    {
+      "Title": "Non-Academic Research Internships for Graduate Students in Hydrogen and Fuel Cell Technologies (Hydrogen INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-non-academic-research-internships-graduate-students-hydrogen"
+    },
+    {
+      "Title": "NSF-NIH Pathfinder Supplements on Quantum Sensors for Biomedical Science",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-nih-pathfinder-supplements-quantum-sensors-biomedical"
+    },
+    {
+      "Title": "Mathematical Foundations of Artificial Intelligence (MFAI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mfai-mathematical-foundations-artificial-intelligence/nsf24-569"
+    },
+    {
+      "Title": "Leveraging Cyberinfrastructure for Research Data Management (RDM)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-leveraging-cyberinfrastructure-research-data-management-rdm"
+    },
+    {
+      "Title": "Graduate Research Internships at National Institute of Biomedical Imaging and Bioengineering (NSF-NIBIB/BETA INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-graduate-research-internships-national-institute-biomedical"
+    },
+    {
+      "Title": "IUCRC Proposals for Research and Thought Leadership on Insurance Risk Modeling and Underwriting Related to Terrorism and Catastrophic Cyber Risks: A Joint NSF and U.S. Department of the Treasury Federal Insurance Office Call",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-iucrc-proposals-research-thought-leadership-insurance-risk"
+    },
+    {
+      "Title": "National Science Foundation Research Traineeship Institutional Partnership Pilot Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/national-science-foundation-research-traineeship/nsf24-566"
+    },
+    {
+      "Title": "Joint National Science Foundation and United States Department of Agriculture National Institute of Food and Agriculture Funding Opportunity: Supporting Foundational Research in Robotics (FRR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-joint-national-science-foundation-united-states-department"
+    },
+    {
+      "Title": "NSF Regional Innovation Engines (NSF Engines)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-engines-nsf-regional-innovation-engines/nsf24-565"
+    },
+    {
+      "Title": "Expanding Geographic and Institutional Diversity in Social, Behavioral, and Economic Sciences (SBE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-expanding-geographic-institutional-diversity-social"
+    },
+    {
+      "Title": "Enhancing STEM Education, Research Capacity, and Workforce Development in Established Program to Stimulate Competitive Research (EPSCoR) Jurisdictions",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-enhancing-stem-education-research-capacity-workforce"
+    },
+    {
+      "Title": "IUSE/Professional Formation of Engineers: Revolutionizing Engineering Departments (IUSE/PFE: RED)",
+      "URL": "https://www.nsf.gov/funding/opportunities/iusepfe-red-iuseprofessional-formation-engineers-revolutionizing/nsf24-564"
+    },
+    {
+      "Title": "Centers of Research Excellence in Science and Technology - Research Infrastructure for Science and Engineering (CREST-RISE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/crest-rise-centers-research-excellence-science-technology-research/nsf24-562"
+    },
+    {
+      "Title": "Foundations for Digital Twins as Catalyzers of Biomedical Technological Innovation (FDT-BioTech)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fdt-biotech-foundations-digital-twins-catalyzers-biomedical/nsf24-561"
+    },
+    {
+      "Title": "Research Internships for Graduate Students at U.S. Army Combat Capabilities Development Command Army Research Laboratory and Ground Vehicle Systems Center (NSF-DEVCOM INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-internships-graduate-students-us-army-combat"
+    },
+    {
+      "Title": "Piloting Departmental-level Systemic Change for Equity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-piloting-departmental-level-systemic-change-equity"
+    },
+    {
+      "Title": "Global Centers (GC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/gc-global-centers/nsf24-556"
+    },
+    {
+      "Title": "Science of Science Approach to Analyzing and Innovating the Biomedical Research Enterprise (SoS:BIO)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-science-science-approach-analyzing-innovating-biomedical"
+    },
+    {
+      "Title": "Expanding Geographic and Institutional Diversity in Computer and Information Science and Engineering (CISE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-expanding-geographic-institutional-diversity-computer"
+    },
+    {
+      "Title": "Developmental Sciences (DS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ds-developmental-sciences/nsf24-544"
+    },
+    {
+      "Title": "Campus Cyberinfrastructure (CC*)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cc-campus-cyberinfrastructure/nsf24-530"
+    },
+    {
+      "Title": "Innovations in Graduate Education Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/innovations-graduate-education-program/nsf24-529"
+    },
+    {
+      "Title": "EPSCoR Research Infrastructure Improvement : EPSCoR Research Fellows",
+      "URL": "https://www.nsf.gov/funding/opportunities/epscor-research-infrastructure-improvement-epscor-research/nsf24-528"
+    },
+    {
+      "Title": "GROWING CONVERGENCE RESEARCH (GCR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/gcr-growing-convergence-research/nsf24-527"
+    },
+    {
+      "Title": "Future Manufacturing (FM)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fm-future-manufacturing/nsf24-525"
+    },
+    {
+      "Title": "NSF and Micron Foundation Partnership for the Robert Noyce Teacher Scholarship Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-micron-foundation-partnership-robert-noyce-teacher"
+    },
+    {
+      "Title": "Centers for Innovation and Community Engagement in Solid Earth Geohazards",
+      "URL": "https://www.nsf.gov/funding/opportunities/centers-innovation-community-engagement-solid-earth/nsf24-515"
+    },
+    {
+      "Title": "Opportunities for Research and Education in the Critical-Zone (ORE-CZ2)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-opportunities-research-education-critical-zone-ore-cz2"
+    },
+    {
+      "Title": "Computer and Information Science and Engineering Graduate Fellowships (CSGrad4US)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-computer-information-science-engineering-graduate"
+    },
+    {
+      "Title": "Collaborative Research in Computational Neuroscience (CRCNS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/crcns-collaborative-research-computational-neuroscience/nsf24-510"
+    },
+    {
+      "Title": "NSF-Lemelson Initiative on Environmental and Social Sustainability in Engineering Education",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-lemelson-initiative-environmental-social-sustainability"
+    },
+    {
+      "Title": "Improving Undergraduate STEM Education - Adaptation, Implementation, and Dissemination (IUSE-AID)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-improving-undergraduate-stem-education-adaptation"
+    },
+    {
+      "Title": "Research Experiences for Teachers in Engineering and Computer Science",
+      "URL": "https://www.nsf.gov/funding/opportunities/research-experiences-teachers-engineering-computer-science/nsf24-503"
+    },
+    {
+      "Title": "Cognitive Neuroscience (CogNeuro)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cogneuro-cognitive-neuroscience/pd24-1699"
+    },
+    {
+      "Title": "STEM Access for Persons with Disabilities (STEM-APWD)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-stem-access-persons-disabilities-stem-apwd"
+    },
+    {
+      "Title": "Veterans Research Supplement (VRS) Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-veterans-research-supplement-vrs-program"
+    },
+    {
+      "Title": "Research Infrastructure in the Social and Behavioral Sciences (RISBS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/risbs-research-infrastructure-social-behavioral-sciences/pd23-277y"
+    },
+    {
+      "Title": "Research on Innovative Technologies for Enhanced Learning (RITEL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ritel-research-innovative-technologies-enhanced-learning/nsf23-624"
+    },
+    {
+      "Title": "Research in the Formation of Engineers (RFE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/rfe-research-formation-engineers/pd24-1340"
+    },
+    {
+      "Title": "Graduate Research Internships in Forensic Science and Criminal Justice Contexts (NSF-NIJ INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-graduate-research-internships-forensic-science-criminal"
+    },
+    {
+      "Title": "Decision, Risk and Management Sciences - Doctoral Dissertation Research Improvement Grants (DRMS-DDRIG)",
+      "URL": "https://www.nsf.gov/funding/opportunities/drms-ddrig-decision-risk-management-sciences-doctoral-dissertation/nsf23-618"
+    },
+    {
+      "Title": "EMpowering BRoader Academic Capacity and Education (EMBRACE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/embrace-empowering-broader-academic-capacity-education/nsf23-617"
+    },
+    {
+      "Title": "International Multilateral Partnerships for Resilient Education and Science System in Ukraine (IMPRESS-U)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-international-multilateral-partnerships-resilient-education"
+    },
+    {
+      "Title": "National Artificial Intelligence Research Institutes",
+      "URL": "https://www.nsf.gov/funding/opportunities/national-artificial-intelligence-research-institutes/nsf23-610"
+    },
+    {
+      "Title": "Mathematical Sciences Research Institutes",
+      "URL": "https://www.nsf.gov/funding/opportunities/mathematical-sciences-research-institutes/nsf23-606"
+    },
+    {
+      "Title": "Mathematical Sciences Postdoctoral Research Fellowships (MSPRF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/msprf-mathematical-sciences-postdoctoral-research-fellowships/nsf23-603"
+    },
+    {
+      "Title": "U.S.-UK Research Collaboration under the NSF-UKRI/Engineering and Physical Sciences Research Council Lead Agency Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-us-uk-research-collaboration-under-nsf-ukriengineering"
+    },
+    {
+      "Title": "Research Experiences for Undergraduates (REU)",
+      "URL": "https://www.nsf.gov/funding/opportunities/reu-research-experiences-undergraduates/nsf23-601"
+    },
+    {
+      "Title": "Teacher Salary Supplements in the Robert Noyce Teacher Scholarship Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-teacher-salary-supplements-robert-noyce-teacher-scholarship"
+    },
+    {
+      "Title": "Historically Black Colleges and Universities - Excellence in Research (HBCU - EiR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hbcu-eir-historically-black-colleges-universities-excellence-research/nsf23-598"
+    },
+    {
+      "Title": "Centers for Research Excellence in Science and Technology (CREST)",
+      "URL": "https://www.nsf.gov/funding/opportunities/crest-centers-research-excellence-science-technology/nsf23-595"
+    },
+    {
+      "Title": "Geoinformatics (GI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/gi-geoinformatics/nsf23-594"
+    },
+    {
+      "Title": "Directorate for Geosciences (GEO) Opportunity for Graduate Students Supplemental Funding to Link Geosciences and Human Health (GeoHealth INTERN)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-directorate-geosciences-geo-opportunity-graduate-students"
+    },
+    {
+      "Title": "Advancing Microelectronics Education",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-microelectronics-education"
+    },
+    {
+      "Title": "Economics",
+      "URL": "https://www.nsf.gov/funding/opportunities/economics/pd23-1320"
+    },
+    {
+      "Title": "Community Infrastructure for Research in Computer and Information Science and Engineering (CIRC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/circ-community-infrastructure-research-computer-information/nsf23-589"
+    },
+    {
+      "Title": "Decision, Risk and Management Sciences (DRMS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/drms-decision-risk-management-sciences/pd23-1321"
+    },
+    {
+      "Title": "Stimulating Diversification in Language Science Research (LangDiv)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-stimulating-diversification-language-science-research"
+    },
+    {
+      "Title": "Robert Noyce Teacher Scholarship Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/robert-noyce-teacher-scholarship-program/nsf23-586"
+    },
+    {
+      "Title": "IUSE: Innovation in Two-Year College STEM Education (ITYC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ityc-iuse-innovation-two-year-college-stem-education/nsf23-584"
+    },
+    {
+      "Title": "A New Supplemental Funding Opportunity for Skills Training in Advanced Research & Technology (START)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-new-supplemental-funding-opportunity-skills-training"
+    },
+    {
+      "Title": "Infrastructure Capacity for Biological Research (Capacity)",
+      "URL": "https://www.nsf.gov/funding/opportunities/capacity-infrastructure-capacity-biological-research/nsf23-580"
+    },
+    {
+      "Title": "Innovative Infrastructure for Biological Research (Innovation)",
+      "URL": "https://www.nsf.gov/funding/opportunities/innovation-innovative-infrastructure-biological-research/nsf23-578"
+    },
+    {
+      "Title": "Centers for Chemical Innovation (CCI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cci-centers-chemical-innovation/nsf23-575"
+    },
+    {
+      "Title": "Archaeometry (AMTRY)",
+      "URL": "https://www.nsf.gov/funding/opportunities/amtry-archaeometry/nsf23-573"
+    },
+    {
+      "Title": "INCLUDES Alliances - Strengthening and Scaling Systems Transformation",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-includes-alliances-strengthening-scaling-systems"
+    },
+    {
+      "Title": "Arctic Research Opportunities",
+      "URL": "https://www.nsf.gov/funding/opportunities/arctic-research-opportunities/nsf23-572"
+    },
+    {
+      "Title": "A Science of Science Approach to Analyzing and Innovating the Biomedical Research Enterprise (SoS:BIO)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sosbio-science-science-approach-analyzing-innovating-biomedical/nsf23-569"
+    },
+    {
+      "Title": "Advancing Research in the Geosciences Using Legacy Scientific Ocean Drilling Cores",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-research-geosciences-using-legacy-scientific-ocean"
+    },
+    {
+      "Title": "Human Networks and Data Science (HNDS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hnds-human-networks-data-science/nsf23-568"
+    },
+    {
+      "Title": "Planning Grants for the Historically Black College and University Excellence in Research (HBCU-EiR) Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-planning-grants-historically-black-college-university"
+    },
+    {
+      "Title": "Archaeology Program Senior Research Awards (Arch-SR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/arch-sr-archaeology-program-senior-research-awards/nsf23-566"
+    },
+    {
+      "Title": "Historically Black Colleges and Universities - Undergraduate Program (HBCU-UP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hbcu-historically-black-colleges-universities-undergraduate/nsf23-563"
+    },
+    {
+      "Title": "GEO EMpowering BRoader Academic Capacity and Education (GEO-EMBRACE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-geo-empowering-broader-academic-capacity-education-geo"
+    },
+    {
+      "Title": "Novel Approaches to Critical Minerals Research in the Geosciences (GEO-CM)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-novel-approaches-critical-minerals-research-geosciences-geo"
+    },
+    {
+      "Title": "Growing Research Access for Nationally Transformative Economic Development (GRANTED)",
+      "URL": "https://www.nsf.gov/funding/opportunities/granted-growing-research-access-nationally-transformative-economic/pd23-221y"
+    },
+    {
+      "Title": "Supporting Workshops to Develop a Strategy for the NSF Arctic Observing Network (AON) Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supporting-workshops-develop-strategy-nsf-arctic-observing"
+    },
+    {
+      "Title": "Special Guidelines for Submitting Collaborative Proposals in Cybersecurity under U.S. National Science Foundation (NSF) and Deutsche Forschungsgemeinschaft e.V. (German Research Foundation, DFG) Collaborative Research Opportunities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals"
+    },
+    {
+      "Title": "NSF-Swiss NSF Lead Agency Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-swiss-nsf-lead-agency-opportunity"
+    },
+    {
+      "Title": "MPS-NCI SuPporting new AReas of Knowledge (SPARK): Cancer as a Living Material - New Ideas and New Connection",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-mps-nci-supporting-new-areas-knowledge-spark-cancer-living"
+    },
+    {
+      "Title": "Special Guidelines for Submitting Proposals: NSF and DFG Opportunity for Collaborations in Physics",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-proposals-nsf-dfg-opportunity"
+    },
+    {
+      "Title": "Oceanographic Facilities and Equipment Support",
+      "URL": "https://www.nsf.gov/funding/opportunities/oceanographic-facilities-equipment-support/nsf23-525"
+    },
+    {
+      "Title": "Training-based Workforce Development for Advanced Cyberinfrastructure",
+      "URL": "https://www.nsf.gov/funding/opportunities/training-based-workforce-development-advanced/nsf23-520"
+    },
+    {
+      "Title": "Non-Academic Research Internships for Graduate Students in Geothermal Energy Supplemental Funding Opportunity (Geothermal INTERN)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-non-academic-research-internships-graduate-students"
+    },
+    {
+      "Title": "Reproducibility and Replicability in Science",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-reproducibility-replicability-science"
+    },
+    {
+      "Title": "Improving Undergraduate STEM Education: Directorate for STEM Education (IUSE: EDU)",
+      "URL": "https://www.nsf.gov/funding/opportunities/iuse-edu-improving-undergraduate-stem-education-directorate-stem/nsf23-510"
+    },
+    {
+      "Title": "Biological Anthropology Program Senior Research Awards (BA-SR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ba-sr-biological-anthropology-program-senior-research-awards/nsf23-503"
+    },
+    {
+      "Title": "SBE Postdoctoral Research Fellowships (SPRF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sprf-sbe-postdoctoral-research-fellowships/nsf23-500"
+    },
+    {
+      "Title": "Atmospheric and Geospace Sciences Postdoctoral Research Fellowships (AGS-PRF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ags-prf-atmospheric-geospace-sciences-postdoctoral-research/nsf22-639"
+    },
+    {
+      "Title": "Building Investigators' Capacity to Leverage Emerging Technologies to Improve STEM Education Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-building-investigators-capacity-leverage-emerging"
+    },
+    {
+      "Title": "Cyberinfrastructure Systems for Scientific Innovation (CSSI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cssi-cyberinfrastructure-systems-scientific-innovation/nsf22-632"
+    },
+    {
+      "Title": "Enhancing Engineering Technology and Advanced Semiconductor Manufacturing Technician Education (ETSTE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-enhancing-engineering-technology-advanced-semiconductor"
+    },
+    {
+      "Title": "Submission of Proposals to NSF Programs that Address the Interdisciplinary Topics of Theoretical Physics Approaches to Aging, Cancer Biology, and Neurodegenerative Disorders",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-submission-proposals-nsf-programs-address-interdisciplinary"
+    },
+    {
+      "Title": "Science and Technology Studies (STS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sts-science-technology-studies/nsf22-629"
+    },
+    {
+      "Title": "NSF Astronomy and Astrophysics Postdoctoral Fellowships (AAPF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/aapf-nsf-astronomy-astrophysics-postdoctoral-fellowships/nsf22-621"
+    },
+    {
+      "Title": "International Collaboration Supplements in Quantum Information Science and Engineering Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-international-collaboration-supplements-quantum-information"
+    },
+    {
+      "Title": "NSF Dynamic Language Infrastructure - NEH Documenting Endangered Languages (DLI-DEL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dli-del-nsf-dynamic-language-infrastructure-neh-documenting/nsf22-615"
+    },
+    {
+      "Title": "Mathematical Biology",
+      "URL": "https://www.nsf.gov/funding/opportunities/mathematical-biology/pd22-7334"
+    },
+    {
+      "Title": "Nuclear Physics - Theory ( NP-T)",
+      "URL": "https://www.nsf.gov/funding/opportunities/np-t-nuclear-physics-theory/pd22-1285"
+    },
+    {
+      "Title": "NSF-NIST Interaction in Basic and Applied Scientific Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-nist-interaction-basic-applied-scientific-research"
+    },
+    {
+      "Title": "CAREER Proposals Submitted to the Directorate for Education and Human Resources (EHR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-career-proposals-submitted-directorate-education-human"
+    },
+    {
+      "Title": "Mid-Career Advancement (MCA)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mca-mid-career-advancement/nsf22-603"
+    },
+    {
+      "Title": "Advancing Educational Innovations and Broadening Participation in STEM with Blockchain Technology",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-educational-innovations-broadening-participation"
+    },
+    {
+      "Title": "Stimulating Integrative Research in Computational Cognition (CompCog)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-stimulating-integrative-research-computational-cognition"
+    },
+    {
+      "Title": "NSF-NIH Research at the Interface of the Biological and Mathematical Sciences",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-nih-research-interface-biological-mathematical-sciences/nsf22-600"
+    },
+    {
+      "Title": "Mathematical Sciences Research Experiences for Undergraduates Sites (DMS REU Sites)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dms-reu-sites-mathematical-sciences-research-experiences-undergraduates/pd22-1139"
+    },
+    {
+      "Title": "Physics Frontiers Centers (PFC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pfc-physics-frontiers-centers/nsf22-592"
+    },
+    {
+      "Title": "Partnership for Prototyping of CMOS+X Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-partnership-prototyping-cmosx-systems"
+    },
+    {
+      "Title": "Geoscience Research Experiences for Post-Baccalaureate Students (GEO-REPS) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-geoscience-research-experiences-post-baccalaureate-students"
+    },
+    {
+      "Title": "Faculty Early Career Development Program (CAREER)",
+      "URL": "https://www.nsf.gov/funding/opportunities/career-faculty-early-career-development-program/nsf22-586"
+    },
+    {
+      "Title": "Innovative Technology Experiences for Students and Teachers (ITEST)",
+      "URL": "https://www.nsf.gov/funding/opportunities/itest-innovative-technology-experiences-students-teachers/nsf22-585"
+    },
+    {
+      "Title": "CHE FY22 International Supplement",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-che-fy22-international-supplement"
+    },
+    {
+      "Title": "Technology Enhancement for Commercial Partnerships (TECP): Supplemental Funding to Current NSF Small Business Innovation Research (SBIR) / Small Business Technology Transfer (STTR) Phase II Awards",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-technology-enhancement-commercial-partnerships-tecp"
+    },
+    {
+      "Title": "Ocean Technical Workforce Education",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-ocean-technical-workforce-education"
+    },
+    {
+      "Title": "Research Experiences for Teachers (RET) Supplement Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-experiences-teachers-ret-supplement-opportunity"
+    },
+    {
+      "Title": "Algorithms for Modern Power Systems (AMPS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/amps-algorithms-modern-power-systems/nsf22-569"
+    },
+    {
+      "Title": "NSF-NIST Interaction in Basic and Applied Scientific Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-nist-interaction-basic-applied-scientific-research/pd22-1642"
+    },
+    {
+      "Title": "Cultural Anthropology Research Experience for Graduates (REG) and Research Experience for Undergraduates (REU) Supplements",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-cultural-anthropology-research-experience-graduates-reg"
+    },
+    {
+      "Title": "Geoscience Lessons for and from Other Worlds (GLOW)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-geoscience-lessons-other-worlds-glow"
+    },
+    {
+      "Title": "Special Guidelines for Submitting Collaborative Proposals under National Science Foundation and Natural Sciences and Engineering Research Council of Canada Collaborative Opportunities in Artificial Intelligence and Quantum Science",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under-0"
+    },
+    {
+      "Title": "NSF-DFG Lead Agency Opportunity in Molecular and Cellular Biology",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-dfg-lead-agency-opportunity-molecular-cellular-biology"
+    },
+    {
+      "Title": "NSF GEO Notification of Funding Opportunity between U.S. and Israeli Geoscientists under the National Science Foundation (NSF) and U.S.-Israel Binational Science Foundation (BSF) Collaborative Research Opportunities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-geo-notification-funding-opportunity-between-us-israeli"
+    },
+    {
+      "Title": "ECosystem for Leading Innovation in Plasma Science and Engineering (ECLIPSE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/eclipse-ecosystem-leading-innovation-plasma-science-engineering/pd24-110z"
+    },
+    {
+      "Title": "Coastlines and People Hubs for Research and Broadening Participation (CoPe)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cope-coastlines-people-hubs-research-broadening-participation/nsf21-613"
+    },
+    {
+      "Title": "Research to Improve STEM Teaching, Learning, and Workforce Development for Persons with Disabilities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-improve-stem-teaching-learning-workforce"
+    },
+    {
+      "Title": "CISE Research Experiences for Undergraduates Sites (CISE REU Sites)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cise-reu-sites-cise-research-experiences-undergraduates-sites/pd21-1139"
+    },
+    {
+      "Title": "Persons with Disabilities - STEM Engagement and Access (PWD-SEA)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-persons-disabilities-stem-engagement-access-pwd-sea"
+    },
+    {
+      "Title": "Tribal Colleges and Universities Program (TCUP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/tcup-tribal-colleges-universities-program/nsf21-595"
+    },
+    {
+      "Title": "EDU Core Research (ECR:Core)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ecrcore-edu-core-research/nsf21-588"
+    },
+    {
+      "Title": "Trans-Atlantic Platform (T-AP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/t-ap-trans-atlantic-platform/pd21-188y"
+    },
+    {
+      "Title": "A Broader Impacts Framework for Proposals Submitted to NSF's Social, Behavioral, and Economic Sciences Directorate",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-broader-impacts-framework-proposals-submitted-nsfs-social"
+    },
+    {
+      "Title": "Catalyzing Industry-University Collaboration in Chemical Research through Industry/University Cooperative Research Centers (IUCRCs)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-catalyzing-industry-university-collaboration-chemical"
+    },
+    {
+      "Title": "Advancing Quantum Education and Workforce Development",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-quantum-education-workforce-development"
+    },
+    {
+      "Title": "Research Internships for Graduate Students at Air Force Research Laboratory (NSF-AFRL INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-internships-graduate-students-air-force-research"
+    },
+    {
+      "Title": "Long Term Research in Environmental Biology (LTREB)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ltreb-long-term-research-environmental-biology/nsf21-544"
+    },
+    {
+      "Title": "Law & Science (LS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ls-law-science/pd21-128y"
+    },
+    {
+      "Title": "Non-Academic Research Internships for Graduate Students (INTERN) Supplemental Funding Opportunity",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-non-academic-research-internships-graduate-students-intern"
+    },
+    {
+      "Title": "Innovation: Research Methods",
+      "URL": "https://www.nsf.gov/funding/opportunities/innovation-research-methods/pd20-166y"
+    },
+    {
+      "Title": "Innovation: Bioinformatics",
+      "URL": "https://www.nsf.gov/funding/opportunities/innovation-bioinformatics/pd20-164y"
+    },
+    {
+      "Title": "Innovation: Instrumentation",
+      "URL": "https://www.nsf.gov/funding/opportunities/innovation-instrumentation/pd20-165y"
+    },
+    {
+      "Title": "Arctic Doctoral Dissertation Research Improvement Grants Arctic Social Sciences, Arctic System Sciences, and Arctic Observing Network (DDRIG)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ddrig-arctic-doctoral-dissertation-research-improvement-grants/nsf20-597"
+    },
+    {
+      "Title": "Ceramics (CER)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cer-ceramics/pd20-1774"
+    },
+    {
+      "Title": "Advancing Educational Innovations that Motivate and Prepare PreK-12 Learners for Computationally-Intensive Industries of the Future",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-educational-innovations-motivate-prepare-prek-12"
+    },
+    {
+      "Title": "Supporting Research on Pandemics within the Civic Innovation Challenge and Broadened NSF Support for the Challenge",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supporting-research-pandemics-within-civic-innovation"
+    },
+    {
+      "Title": "Special Guidelines for Submitting Collaborative Proposals under National Science Foundation (NSF) and US-Israel Binational Science Foundation (BSF) Collaborative Research Opportunities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-special-guidelines-submitting-collaborative-proposals-under-1"
+    },
+    {
+      "Title": "Encouraging Mid-scale Research Infrastructure in Computer and Information Science and Engineering",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-encouraging-mid-scale-research-infrastructure-computer"
+    },
+    {
+      "Title": "Plant Biotic Interactions",
+      "URL": "https://www.nsf.gov/funding/opportunities/plant-biotic-interactions/nsf20-576"
+    },
+    {
+      "Title": "Open Science for Research Data",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-open-science-research-data"
+    },
+    {
+      "Title": "United States-Ireland-Northern Ireland R&D Partnership",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-united-states-ireland-northern-ireland-rd-partnership"
+    },
+    {
+      "Title": "PFE: Research Initiation in Engineering Formation (PFE: RIEF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pfe-rief-pfe-research-initiation-engineering-formation/nsf20-558"
+    },
+    {
+      "Title": "Undergraduate Research Experiences in Advanced Technological Education (ATE-URE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-undergraduate-research-experiences-advanced-technological"
+    },
+    {
+      "Title": "Build and Broaden: Enabling New Social, Behavioral and Economic Science Collaborations with Minority-Serving Institutions",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-build-broaden-enabling-new-social-behavioral-economic"
+    },
+    {
+      "Title": "Foundational Research in Robotics (FRR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/frr-foundational-research-robotics/pd20-144y"
+    },
+    {
+      "Title": "Frontera Leadership-Class Computing Allocations",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-frontera-leadership-class-computing-allocations"
+    },
+    {
+      "Title": "Science of Science: Discovery, Communication and Impact (SoS:DCI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sosdci-science-science-discovery-communication-impact/pd19-126y"
+    },
+    {
+      "Title": "Science of Learning and Augmented Intelligence (SL)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sl-science-learning-augmented-intelligence/pd19-127y"
+    },
+    {
+      "Title": "Accountable Institutions and Behavior (AIB)",
+      "URL": "https://www.nsf.gov/funding/opportunities/aib-accountable-institutions-behavior/pd19-120y"
+    },
+    {
+      "Title": "Security and Preparedness (SAP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sap-security-preparedness/pd19-118y"
+    },
+    {
+      "Title": "BIO Research Experience for Undergraduates Sites (BIO REU Sites)",
+      "URL": "https://www.nsf.gov/funding/opportunities/bio-reu-sites-bio-research-experience-undergraduates-sites/157200"
+    },
+    {
+      "Title": "National Science Foundation (NSF) and Japan Science and Technology Agency (JST) Collaborative Research Opportunity in Smart and Connected Communities",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-national-science-foundation-nsf-japan-science-technology"
+    },
+    {
+      "Title": "OCE Research Experiences for Undergraduates Sites (OCE REU Sites)",
+      "URL": "https://www.nsf.gov/funding/opportunities/oce-reu-sites-oce-research-experiences-undergraduates-sites/157153"
+    },
+    {
+      "Title": "Effective Practices for Data",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-effective-practices-data"
+    },
+    {
+      "Title": "Methodology, Measurement, and Statistics (MMS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mms-methodology-measurement-statistics/nsf19-575"
+    },
+    {
+      "Title": "Research on Sexual Harassment and Other Forms of Harassment in Science, Technology, Engineering and Mathematics (STEM) Contexts",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-research-sexual-harassment-other-forms-harassment-science"
+    },
+    {
+      "Title": "High-Risk Research in Biological Anthropology and Archaeology (HRRBAA)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hrrbaa-high-risk-research-biological-anthropology-archaeology/nsf19-570"
+    },
+    {
+      "Title": "Supporting Research at the Intersection of Agricultural Science, Big Data, Informatics, and Smart Communities, a joint effort between NSF and the U.S. Department of Agriculture's National Institute of Food and Agriculture (USDA/NIFA)",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-supporting-research-intersection-agricultural-science-big"
+    },
+    {
+      "Title": "Capacity: Cyberinfrastructure",
+      "URL": "https://www.nsf.gov/funding/opportunities/capacity-cyberinfrastructure/pd18-1165"
+    },
+    {
+      "Title": "Capacity: Biological Collections",
+      "URL": "https://www.nsf.gov/funding/opportunities/capacity-biological-collections/pd18-1197"
+    },
+    {
+      "Title": "Capacity: Biological Field Stations and Marine Laboratories (FSML)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fsml-capacity-biological-field-stations-marine-laboratories/pd18-1104"
+    },
+    {
+      "Title": "Announcing a Core Program within the Division of Computing and Communication Foundations",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-announcing-core-program-within-division-computing"
+    },
+    {
+      "Title": "Foundations of Emerging Technologies (FET)",
+      "URL": "https://www.nsf.gov/funding/opportunities/fet-foundations-emerging-technologies/pd25-089y"
+    },
+    {
+      "Title": "Macromolecular, Supramolecular, and Nanochemistry (MSN)",
+      "URL": "https://www.nsf.gov/funding/opportunities/msn-macromolecular-supramolecular-nanochemistry/pd18-6885"
+    },
+    {
+      "Title": "Chemical Systems and Solutions (CSS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/css-chemical-systems-solutions/pd26-393y"
+    },
+    {
+      "Title": "Chemical Catalysis (CAT)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cat-chemical-catalysis/pd18-6884"
+    },
+    {
+      "Title": "Chemical Mechanism, Function, and Properties (CMFP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cmfp-chemical-mechanism-function-properties/pd18-9102"
+    },
+    {
+      "Title": "Chemical Structure and Dynamics (CSD)",
+      "URL": "https://www.nsf.gov/funding/opportunities/csd-chemical-structure-dynamics/pd18-9101"
+    },
+    {
+      "Title": "Chemistry of Life Processes (CLP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/clp-chemistry-life-processes/pd18-6883"
+    },
+    {
+      "Title": "Chemical Theory, Models, and Computational Methods (CTMC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ctmc-chemical-theory-models-computational-methods/pd18-6881"
+    },
+    {
+      "Title": "Chemical Measurement and Imaging (CMI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cmi-chemical-measurement-imaging/pd18-6880"
+    },
+    {
+      "Title": "Chemical Synthesis (SYN)",
+      "URL": "https://www.nsf.gov/funding/opportunities/syn-chemical-synthesis/pd18-6878"
+    },
+    {
+      "Title": "Stimulating Educational Neuroscientific Research through the Integrative Strategies for Understanding Neural and Cognitive Systems (NCS) program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-stimulating-educational-neuroscientific-research-through"
+    },
+    {
+      "Title": "NSF Mathematical Sciences Graduate Internship",
+      "URL": "https://www.nsf.gov/funding/opportunities/nsf-mathematical-sciences-graduate-internship/106848"
+    },
+    {
+      "Title": "Encouraging Participation of Cloud Computing Providers in Computer and Information Science and Engineering Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-encouraging-participation-cloud-computing-providers-computer"
+    },
+    {
+      "Title": "Advancing Frontiers in Seafloor Science and Engineering Research",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-advancing-frontiers-seafloor-science-engineering-research"
+    },
+    {
+      "Title": "Historically Black Colleges and Universities Excellence in Research Program",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-historically-black-colleges-universities-excellence-research"
+    },
+    {
+      "Title": "Electronic and Photonic Materials",
+      "URL": "https://www.nsf.gov/funding/opportunities/electronic-photonic-materials/pd20-1775"
+    },
+    {
+      "Title": "Solid State and Materials Chemistry",
+      "URL": "https://www.nsf.gov/funding/opportunities/solid-state-materials-chemistry/pd20-1762"
+    },
+    {
+      "Title": "Metals and Metallic Nanostructures (MMN)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mmn-metals-metallic-nanostructures/pd20-1771"
+    },
+    {
+      "Title": "Condensed Matter Physics",
+      "URL": "https://www.nsf.gov/funding/opportunities/condensed-matter-physics/pd20-1710"
+    },
+    {
+      "Title": "Polymers",
+      "URL": "https://www.nsf.gov/funding/opportunities/polymers/pd20-1773"
+    },
+    {
+      "Title": "Biomaterials (BMAT)",
+      "URL": "https://www.nsf.gov/funding/opportunities/bmat-biomaterials/pd20-7623"
+    },
+    {
+      "Title": "LIGO Research Support",
+      "URL": "https://www.nsf.gov/funding/opportunities/ligo-research-support/pd20-1252"
+    },
+    {
+      "Title": "Quantum Information Science ( QIS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/qis-quantum-information-science/pd24-7281"
+    },
+    {
+      "Title": "Particle Astrophysics - Experiment",
+      "URL": "https://www.nsf.gov/funding/opportunities/particle-astrophysics-experiment/pd24-7235"
+    },
+    {
+      "Title": "Integrative Activities in Physics ( IAP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/iap-integrative-activities-physics/pd24-9134"
+    },
+    {
+      "Title": "Nuclear Physics - Experiment ( NP-E)",
+      "URL": "https://www.nsf.gov/funding/opportunities/np-e-nuclear-physics-experiment/pd24-7201"
+    },
+    {
+      "Title": "Elementary Particle Physics, Astrophysics and Cosmology - Theory ( EPP-T)",
+      "URL": "https://www.nsf.gov/funding/opportunities/epp-t-elementary-particle-physics-astrophysics-cosmology-theory/pd26-1286"
+    },
+    {
+      "Title": "Atomic, Molecular and Optical Physics - Experiment ( AMO-E)",
+      "URL": "https://www.nsf.gov/funding/opportunities/amo-e-atomic-molecular-optical-physics-experiment/pd26-1241"
+    },
+    {
+      "Title": "Elementary Particle Physics - Experiment ( EPP-E)",
+      "URL": "https://www.nsf.gov/funding/opportunities/epp-e-elementary-particle-physics-experiment/pd20-1221"
+    },
+    {
+      "Title": "Atomic, Molecular and Optical Physics - Theory ( AMO-T)",
+      "URL": "https://www.nsf.gov/funding/opportunities/amo-t-atomic-molecular-optical-physics-theory/pd24-1284"
+    },
+    {
+      "Title": "Physics of Living Systems (PoLS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pols-physics-living-systems/pd26-7246"
+    },
+    {
+      "Title": "NSF Mathematical Sciences Graduate Internship",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-nsf-mathematical-sciences-graduate-internship"
+    },
+    {
+      "Title": "Crosscutting Activities in Materials Research (XC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/xc-crosscutting-activities-materials-research/pd18-7222"
+    },
+    {
+      "Title": "Connections in Quantum Information Science (CQIS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cqis-connections-quantum-information-science/pd16-7203"
+    },
+    {
+      "Title": "Natural Hazards Engineering Research Infrastructure (NHERI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nheri-natural-hazards-engineering-research-infrastructure/nsf15-598"
+    },
+    {
+      "Title": "Small Business/Engineering Research Center Collaborative Opportunity (SECO) - Supplemental Funding Opportunity for Current SBIR/STTR Phase II Awardees",
+      "URL": "https://www.nsf.gov/funding/opportunities/dcl-small-businessengineering-research-center-collaborative"
+    },
+    {
+      "Title": "Facilitating Research at Predominantly Undergraduate Institutions: (RUI and ROA-PUI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/rui-roa-pui-facilitating-research-predominantly-undergraduate/nsf14-579"
+    },
+    {
+      "Title": "Human-Centered Computing (HCC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/hcc-human-centered-computing/pd25-7367"
+    },
+    {
+      "Title": "Molecular Biophysics",
+      "URL": "https://www.nsf.gov/funding/opportunities/molecular-biophysics/pd13-1144"
+    },
+    {
+      "Title": "Systems and Synthetic Biology",
+      "URL": "https://www.nsf.gov/funding/opportunities/systems-synthetic-biology/pd13-8011"
+    },
+    {
+      "Title": "Genetic Mechanisms",
+      "URL": "https://www.nsf.gov/funding/opportunities/genetic-mechanisms/pd13-1112"
+    },
+    {
+      "Title": "Cellular Dynamics and Function",
+      "URL": "https://www.nsf.gov/funding/opportunities/cellular-dynamics-function/pd13-1114"
+    },
+    {
+      "Title": "Physiological and Structural Systems (PSS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pss-physiological-structural-systems/pd11-7658"
+    },
+    {
+      "Title": "Neural Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/neural-systems/pd11-7714"
+    },
+    {
+      "Title": "Developmental Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/developmental-systems/pd11-1119"
+    },
+    {
+      "Title": "Behavioral Systems",
+      "URL": "https://www.nsf.gov/funding/opportunities/behavioral-systems/pd11-7659"
+    },
+    {
+      "Title": "Science of Organizations (SoO)",
+      "URL": "https://www.nsf.gov/funding/opportunities/soo-science-organizations/pd11-8031"
+    },
+    {
+      "Title": "Ecosystem Science (ES)",
+      "URL": "https://www.nsf.gov/funding/opportunities/es-ecosystem-science/pd11-7381"
+    },
+    {
+      "Title": "Evolutionary Processes (EP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ep-evolutionary-processes/pd11-7378"
+    },
+    {
+      "Title": "Population & Community Ecology (PCE)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pce-population-community-ecology/pd11-1196"
+    },
+    {
+      "Title": "Systematics & Biodiversity Science (SBS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/sbs-systematics-biodiversity-science/pd11-1198"
+    },
+    {
+      "Title": "Research Experiences for Teachers: Supplement Opportunity (RET)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ret-research-experiences-teachers-supplement-opportunity/104199"
+    },
+    {
+      "Title": "Combinatorics",
+      "URL": "https://www.nsf.gov/funding/opportunities/combinatorics/pd18-7970"
+    },
+    {
+      "Title": "Computer Systems Research (CSR)",
+      "URL": "https://www.nsf.gov/funding/opportunities/csr-computer-systems-research/103515"
+    },
+    {
+      "Title": "Networking Technology and Systems (NeTS)",
+      "URL": "https://www.nsf.gov/funding/opportunities/nets-networking-technology-systems/103516"
+    },
+    {
+      "Title": "Software and Hardware Foundations (SHF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/shf-software-hardware-foundations/pd25-7798"
+    },
+    {
+      "Title": "Communications and Information Foundations (CIF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/cif-communications-information-foundations/pd25-7797"
+    },
+    {
+      "Title": "Algorithmic Foundations (AF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/af-algorithmic-foundations/pd25-7796"
+    },
+    {
+      "Title": "Information Integration and Informatics (III)",
+      "URL": "https://www.nsf.gov/funding/opportunities/iii-information-integration-informatics/pd25-7364"
+    },
+    {
+      "Title": "Robust Intelligence (RI)",
+      "URL": "https://www.nsf.gov/funding/opportunities/ri-robust-intelligence/103514"
+    },
+    {
+      "Title": "Plasma Physics",
+      "URL": "https://www.nsf.gov/funding/opportunities/plasma-physics/pd23-1242"
+    },
+    {
+      "Title": "Chemistry Research Experiences for Undergraduates Sites (CHE REU Sites)",
+      "URL": "https://www.nsf.gov/funding/opportunities/che-reu-sites-chemistry-research-experiences-undergraduates-sites/pd20-1986"
+    },
+    {
+      "Title": "Ocean Drilling Program (ODP)",
+      "URL": "https://www.nsf.gov/funding/opportunities/odp-ocean-drilling-program/pd14-5720"
+    },
+    {
+      "Title": "Computational Mathematics",
+      "URL": "https://www.nsf.gov/funding/opportunities/computational-mathematics/pd16-1271"
+    },
+    {
+      "Title": "Applied Mathematics",
+      "URL": "https://www.nsf.gov/funding/opportunities/applied-mathematics/pd16-1266"
+    },
+    {
+      "Title": "Analysis",
+      "URL": "https://www.nsf.gov/funding/opportunities/analysis/pd20-1281"
+    },
+    {
+      "Title": "Algebra and Number Theory",
+      "URL": "https://www.nsf.gov/funding/opportunities/algebra-number-theory/pd20-1264"
+    },
+    {
+      "Title": "Mathematical Sciences Infrastructure Program ( MATHINF)",
+      "URL": "https://www.nsf.gov/funding/opportunities/mathinf-mathematical-sciences-infrastructure-program/pd20-1260"
+    },
+    {
+      "Title": "Topology",
+      "URL": "https://www.nsf.gov/funding/opportunities/topology/pd22-1267"
+    },
+    {
+      "Title": "Statistics",
+      "URL": "https://www.nsf.gov/funding/opportunities/statistics/pd18-1269"
+    },
+    {
+      "Title": "Foundations",
+      "URL": "https://www.nsf.gov/funding/opportunities/foundations/pd18-1268"
+    },
+    {
+      "Title": "Probability",
+      "URL": "https://www.nsf.gov/funding/opportunities/probability/pd18-1263"
+    },
+    {
+      "Title": "Sociology",
+      "URL": "https://www.nsf.gov/funding/opportunities/sociology/pd98-1331"
+    },
+    {
+      "Title": "Perception, Action & Cognition (PAC)",
+      "URL": "https://www.nsf.gov/funding/opportunities/pac-perception-action-cognition/pd09-7252"
+    },
+    {
+      "Title": "Social Psychology",
+      "URL": "https://www.nsf.gov/funding/opportunities/social-psychology/pd22-1332"
+    },
+    {
+      "Title": "Geometric Analysis",
+      "URL": "https://www.nsf.gov/funding/opportunities/geometric-analysis/pd22-1265"
+    },
+    {
+      "Title": "National Facilities",
+      "URL": "https://www.nsf.gov/funding/opportunities/national-facilities/pd05-1743"
+    },
+    {
+      "Title": "Linguistics",
+      "URL": "https://www.nsf.gov/funding/opportunities/linguistics/pd98-1311"
+    }
+  ]
+}

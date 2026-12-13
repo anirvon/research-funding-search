@@ -1,0 +1,14 @@
+# Store text with LF line endings in the repository.
+* text=auto
+
+# Shell scripts must keep LF endings, or bash fails on Linux and WSL.
+*.sh text eol=lf
+# Windows batch files keep CRLF endings.
+*.cmd text eol=crlf
+
+# Reviewed evidence texts are matched by SHA-256 hash. Never change their bytes.
+data/evidence/** -text
+
+*.pdf binary
+*.png binary
+*.docx binary
